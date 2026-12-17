@@ -37,7 +37,7 @@ Blending **OOP** and **FP** paradigms across low-level systems work, cross-platf
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RoNiN-shadow&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mark's GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RoNiN-shadow&show_icons=true&theme=tokyonight&hide_border=true" alt="Mark's GitHub stats" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoNiN-shadow&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
