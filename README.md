@@ -27,6 +27,7 @@ Blending **OOP** and **FP** paradigms across low-level systems work, cross-platf
 
 - **[tModLoader](https://github.com/tModLoader/tModLoader)** (`C#`) — Fixed multi-client log corruption on Linux via exclusive file locking (`FileShare.None`) and automated Steam path discovery on Debian/Ubuntu.
 - **[ripdrag](https://github.com/nik012003/ripdrag)** (`Rust`, `GTK4`) — Resolved drag-and-drop failures inside Flatpak sandboxes by migrating URI handling to native `FileList` content providers via `xdg-desktop-portal`.
+- **[pova](https://github.com/P0r0ro/pova)** (`Rust`, `HTTP`) — Diagnosed signed-out playback failures in EU regions caused by YouTube GDPR consent redirects (`consent.youtube.com`), verified the `SOCS=CAI` consent cookie workaround, and updated signing-in documentation.
 
 ### 📺 Content & Links
 
